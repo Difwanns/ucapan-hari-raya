@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selamat Hari Raya Idul Fitri</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Landing Section -->
+    <section id="landing">
+        <div class="stars"></div>
+        <div class="particles">
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+        </div>
+        <div class="moon">
+            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <radialGradient id="moonGradient" cx="30%" cy="30%">
+                        <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+                        <stop offset="70%" style="stop-color:#FFA500;stop-opacity:1" />
+                        <stop offset="100%" style="stop-color:#FFD700;stop-opacity:0" />
+                    </radialGradient>
+                </defs>
+                <circle cx="50" cy="50" r="40" fill="url(#moonGradient)" />
+            </svg>
+        </div>
+        <div class="content">
+            <h1 class="main-title">Selamat Hari Raya Idul Fitri</h1>
+            <p class="subtitle">Mohon Maaf Lahir dan Batin</p>
+            <p class="shahada">مِنَ الْعَائِذِينَ وَالْفَائِزِينَ</p>
+            <p class="shahada-translation">Minal aidzin wal faidzin</p>
+        </div>
+    </section>
+
+    <!-- Ucapan Utama -->
+    <section id="hero-message">
+        <div class="container">
+            <p class="poetic-text">
+                Dalam keheningan malam yang dipenuhi gemuruh takbir,<br>
+                Kita kembali ke pangkuan fitrah yang murni dan suci.<br>
+                Maafkanlah segala lupa dan khilaf yang pernah terucap,<br>
+                Dalam perjalanan hidup ini, kita belajar dari setiap langkah.<br><br>
+                Semoga cahaya Idul Fitri menerangi jalan ke depan,<br>
+                Membawa kedamaian hati dan kebahagiaan yang abadi.<br>
+                Mari kita sambut hari baru dengan tekad yang kuat,<br>
+                Menjadi manusia yang lebih baik, lebih bijak, dan penuh kasih.
+            </p>
+        </div>
+    </section>
+
+    <!-- Interactive Cards -->
+    <section id="cards">
+        <div class="container">
+            <div class="card" id="maaf-card">
+                <h3>Maaf</h3>
+                <p>Klik untuk pesan maaf yang tulus</p>
+            </div>
+            <div class="card" id="harapan-card">
+                <h3>Harapan</h3>
+                <p>Klik untuk harapan baru</p>
+            </div>
+            <div class="card" id="doa-card">
+                <h3>Doa</h3>
+                <p>Klik untuk doa kebaikan</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Personalized Message -->
+    <section id="personalized">
+        <div class="container">
+            <h2>Kirim Ucapan Pribadi</h2>
+            <input type="text" id="name-input" placeholder="Masukkan nama Anda">
+            <button id="submit-btn">Kirim Ucapan</button>
+            <p id="personal-message"></p>
+        </div>
+    </section>
+
+    <!-- Closing Section -->
+    <section id="closing">
+        <div class="container">
+            <p class="closing-text">
+                Semoga Hari Raya Idul Fitri ini membawa berkah dan kebahagiaan yang tiada tara.<br>
+                Mari kita jaga silaturahmi dan saling mengingatkan dalam kebaikan.
+            </p>
+            <div class="buttons">
+                <button id="share-btn">Bagikan</button>
+                <button id="copy-btn">Kirim ke Teman</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal for Cards -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <p id="modal-text"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
